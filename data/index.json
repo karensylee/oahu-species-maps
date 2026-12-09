@@ -1,0 +1,107 @@
+{
+ "frame": {
+  "x0": 566200.0,
+  "y0": 2411100.0,
+  "cell_m": 44.0,
+  "crs": "EPSG:32604"
+ },
+ "grid": {
+  "cols": 1316,
+  "rows": 801,
+  "cell_m": 88.0,
+  "hyp_bands_m": [
+   0,
+   50,
+   100,
+   150,
+   200,
+   250,
+   300,
+   350,
+   400,
+   450,
+   500,
+   550,
+   600,
+   650,
+   700,
+   750,
+   800,
+   850,
+   900,
+   950,
+   1000,
+   1050,
+   1100,
+   1150,
+   1200,
+   1250
+  ],
+  "hyp_share": [
+   0.29387,
+   0.08934,
+   0.07553,
+   0.07507,
+   0.07795,
+   0.08961,
+   0.06892,
+   0.05427,
+   0.0428,
+   0.03475,
+   0.0274,
+   0.02044,
+   0.01572,
+   0.01245,
+   0.00854,
+   0.00568,
+   0.00381,
+   0.00137,
+   0.00082,
+   0.00048,
+   0.00034,
+   0.00021,
+   0.00019,
+   0.00035,
+   0.0001
+  ]
+ },
+ "window": "POLYGON((-158.32 21.22,-157.60 21.22,-157.60 21.74,-158.32 21.74,-158.32 21.22))",
+ "species": [
+  {
+   "slug": "elepaio",
+   "label": "ʻElepaio · Oʻahu ʻelepaio",
+   "scientific": "Chasiempis ibidis",
+   "taxonKey": 6086250
+  },
+  {
+   "slug": "kolea",
+   "label": "Kōlea · Pacific golden-plover",
+   "scientific": "Pluvialis fulva",
+   "taxonKey": 2480331
+  },
+  {
+   "slug": "aeo",
+   "label": "Aeʻo · Hawaiian stilt",
+   "scientific": "Himantopus mexicanus knudseni",
+   "taxonKey": 5229128
+  },
+  {
+   "slug": "ohia",
+   "label": "ʻŌhiʻa lehua · Tree of the myrtle family",
+   "scientific": "Metrosideros polymorpha",
+   "taxonKey": 3185315
+  },
+  {
+   "slug": "honu",
+   "label": "Honu · Green sea turtle",
+   "scientific": "Chelonia mydas",
+   "taxonKey": 2442225
+  },
+  {
+   "slug": "pueo",
+   "label": "Pueo · Hawaiian short-eared owl",
+   "scientific": "Asio flammeus sandwichensis",
+   "taxonKey": 2497295
+  }
+ ]
+}

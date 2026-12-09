@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oʻahu species · Firefly maps from GBIF</title>
+<meta name="description" content="Pick an Oʻahu species and draw a Firefly-style map of where people have recorded it, from GBIF occurrence records.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23070B12%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2710%27 fill=%27%23F4B26A%27 opacity=%27.35%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%274%27 fill=%27%23FFF1DC%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans:wght@300;400;500;600&display=block" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Oʻahu species <span>Firefly maps from GBIF</span></h1>
+  <div class="controls">
+    <label for="species">Species</label>
+    <select id="species"></select>
+    <div id="search-wrap" hidden>
+      <input id="search" type="search" placeholder="e.g. Pluvialis fulva, honu, Hawaiian hoary bat" autocomplete="off" aria-label="Search GBIF for a taxon">
+      <ul id="results" role="listbox"></ul>
+    </div>
+    <button id="download" disabled>Download PNG</button>
+  </div>
+  <p id="status" role="status" aria-live="polite"></p>
+</header>
+<main>
+  <canvas id="map" width="3000" height="1875" aria-label="Firefly map of GBIF records of the selected species on Oʻahu"></canvas>
+</main>
+<footer>
+  <p>Each point of light is a place where the species has been recorded since 2000, brighter where records stack up (GBIF
+  occurrence search inside the Oʻahu window, coordinates present, no geospatial issue, occurrence status present).
+  Records whose coordinates are blurred by more than 1 km are left off: iNaturalist obscures rare species to a ~30 km
+  cell, so those points are not where the animal or plant was. Panels, title and labels are placed by an obstacle
+  search that keeps them off the island and off dense glow, after the California Firefly poster.</p>
+  <p>The listed species are pre-built from GBIF pulls (dates on each map). “Another species” queries GBIF live from your
+  browser, up to 12,000 records. Photos are CC0 or CC BY only. Relief: USGS 3DEP and NOAA NCEI Coastal Relief Model.
+  Firefly style after John Nelson (Esri). <a id="gbif-link" href="https://www.gbif.org" rel="noopener">See this query on GBIF.org</a>.</p>
+  <p class="sig">Author: Karen Lee</p>
+</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
